@@ -1,0 +1,29 @@
+Job Title: Backend Software Engineer (Python / FastAPI)
+Company: SampleTech Platform Services
+Location: Bengaluru, India (Hybrid)
+
+About the Role
+We are looking for a Backend Software Engineer to design, build, and maintain reliable APIs and data services powering our financial workflow platform.
+
+Required Qualifications (Must Have)
+- 2+ years of hands-on software engineering experience building backend services in Python.
+- Strong proficiency with FastAPI (or similar Python web frameworks such as Django) and designing RESTful APIs with OpenAPI documentation.
+- Solid experience with PostgreSQL, SQLAlchemy, schema migrations (Alembic), and database optimization (indexing, query tuning).
+- Experience writing automated testing suites with Pytest (unit testing and integration testing).
+- Proficiency with Docker, Git, and CI/CD pipelines (GitHub Actions or GitLab CI).
+- Understanding of application security fundamentals including JWT authentication and rate limiting.
+
+Preferred Qualifications (Nice to Have)
+- Experience with Redis caching and asynchronous task queues (Celery).
+- Exposure to AWS or Google Cloud deployments.
+- Familiarity with Linux administration and observability (Prometheus, Grafana, or structured logging).
+- Experience working in Agile/Scrum teams and conducting thorough code reviews.
+
+Education
+- Bachelor's degree in Computer Science, Engineering, or equivalent practical experience.
+
+Key Responsibilities
+- Design, implement, and test clean REST API endpoints and modular backend services.
+- Optimize SQL queries and database schemas to sustain low-latency reads and writes.
+- Automate testing, linting, and deployments via CI/CD.
+- Collaborate with frontend and product teams to clarify technical requirements and ship iteratively.

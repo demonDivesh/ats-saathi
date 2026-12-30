@@ -1,0 +1,40 @@
+AARAV VERMA
+Bengaluru, India | aarav.verma.example@example.com | +91-98000-00001
+GitHub: https://github.com/aarav-verma-sample | LinkedIn: https://linkedin.com/in/aarav-verma-sample
+
+PROFESSIONAL SUMMARY
+Final-year Computer Science student specializing in backend development with Python, FastAPI, and PostgreSQL. Built academic and personal web applications focusing on REST APIs, clean modular code, and containerized deployments. Seeking a Software Engineer or Backend Intern/Fresher role.
+
+EDUCATION
+B.Tech in Computer Science and Engineering | National Institute of Sample Technology | 2022 - 2026
+CGPA: 8.6 / 10
+Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, HTML, CSS
+Frameworks: FastAPI, React, Flask
+Databases: PostgreSQL, SQLite, Redis
+Tools & DevOps: Git, GitHub, Docker, Linux, Postman
+Testing: Pytest
+
+PROJECTS
+Campus Ledger API (Python, FastAPI, PostgreSQL, Docker, Pytest)
+- Designed and built a REST API for tracking student club budgets and expense approvals using FastAPI and SQLAlchemy.
+- Implemented JWT authentication with role-based access control for treasurers and faculty reviewers.
+- Wrote 42 automated unit and integration tests using Pytest covering expense workflows and edge cases.
+- Added Alembic migrations and containerized the backend and PostgreSQL database using Docker Compose.
+
+StudyPulse Notes Search (Python, Flask, SQLite, Scikit-learn)
+- Created a full-text search tool over lecture notes using TF-IDF and cosine similarity to rank relevant passages.
+- Built a lightweight HTML/CSS frontend allowing students to filter notes by subject and semester.
+- Reduced average manual search time during exam revision demos from browsing multiple PDFs to a single query.
+
+INTERNSHIP EXPERIENCE
+Backend Engineering Intern | Kaveri Digital Labs (Synthetic Sample) | May 2025 - July 2025
+- Developed 6 REST endpoints in FastAPI for internal inventory reporting and paginated CSV exports.
+- Fixed N+1 query bottlenecks by reviewing SQL joins and adding PostgreSQL indexes on lookup columns.
+- Collaborated in Agile sprints, participated in pull request code reviews, and documented OpenAPI schemas.
+
+CERTIFICATIONS & ACHIEVEMENTS
+- Smart India Sample Hackathon Finalist (2024) - Built civic complaint routing prototype in 36 hours.
+- PostgreSQL Foundations Course Certificate (2025).

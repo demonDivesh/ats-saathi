@@ -1,0 +1,34 @@
+PRIYA NAIR
+Pune, India | priya.nair.example@example.com | +91-98000-00002
+GitHub: https://github.com/priya-nair-sample | LinkedIn: https://linkedin.com/in/priya-nair-sample
+
+SUMMARY
+Senior Full Stack Engineer with 5+ years of experience designing, building, and operating scalable web applications using React, TypeScript, Node.js, PostgreSQL, and AWS. Track record of leading technical architecture migrations, improving API latency, and mentoring junior developers.
+
+EXPERIENCE
+Senior Software Engineer | Sahyadri Cloud Systems (Synthetic Sample) | Jan 2023 - Present
+- Architected and delivered a multi-tenant analytics dashboard serving 45,000 monthly active users using React, TypeScript, TanStack Query, and Tailwind CSS.
+- Led migration of 14 legacy REST APIs from Express.js to NestJS with PostgreSQL, reducing p95 API latency from 620ms to 190ms through query optimization, composite indexing, and Redis caching.
+- Built automated CI/CD pipelines using GitHub Actions and Docker to deploy containerized services to AWS ECS and RDS with zero-downtime rolling releases.
+- Established automated testing standards using Jest, React Testing Library, and Playwright, raising code coverage from 38% to 84%.
+- Mentored 4 engineers through architecture design reviews, pair programming, and structured onboarding documentation.
+
+Software Engineer | Deccan Commerce Technologies (Synthetic Sample) | Jul 2020 - Dec 2022
+- Developed customer checkout and order tracking microservices in Node.js, TypeScript, Express.js, and MongoDB processing 120,000+ monthly orders.
+- Implemented OAuth 2.0, JWT token rotation, and rate limiting across public API gateways to address OWASP Top 10 risks.
+- Optimized storefront bundle size by 41% via Vite migration, route-level code splitting, and responsive design fixes improving Web Accessibility (WCAG 2.1 AA).
+- Partnered closely with product managers and QA in Agile/Scrum sprints to ship bi-weekly releases with 99.95% uptime monitored via Prometheus and Grafana.
+
+EDUCATION
+B.E. in Information Technology | Pune Institute of Sample Engineering | 2016 - 2020
+First Class with Distinction (8.9 / 10)
+
+TECHNICAL SKILLS
+Frontend: React, TypeScript, JavaScript, Next.js, Tailwind CSS, HTML, CSS, Redux, TanStack Query, Vite, Responsive Design, Web Accessibility
+Backend: Node.js, Express.js, NestJS, Python, FastAPI, REST APIs, GraphQL, WebSockets, Microservices
+Databases: PostgreSQL, MongoDB, Redis, Database Optimization, Database Design
+Cloud & DevOps: AWS (EC2, S3, ECS, RDS, Lambda), Docker, Kubernetes, Terraform, GitHub Actions, CI/CD, Linux, Nginx, Prometheus, Grafana
+Testing & Security: Jest, Vitest, Playwright, React Testing Library, Automated Testing, Unit Testing, Integration Testing, OAuth 2.0, JWT, Application Security
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Associate (2023)

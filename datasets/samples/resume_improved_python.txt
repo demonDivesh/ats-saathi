@@ -1,0 +1,40 @@
+AARAV VERMA
+Bengaluru, India | aarav.verma.example@example.com | +91-98000-00001
+GitHub: https://github.com/aarav-verma-sample | LinkedIn: https://linkedin.com/in/aarav-verma-sample
+
+PROFESSIONAL SUMMARY
+Computer Science graduate and Backend Engineer focused on Python, FastAPI, PostgreSQL, and automated testing. Experienced in building REST APIs, optimizing SQL queries with indexing, implementing JWT authentication, and shipping Dockerized services through CI/CD pipelines.
+
+EDUCATION
+B.Tech in Computer Science and Engineering | National Institute of Sample Technology | 2022 - 2026
+CGPA: 8.6 / 10
+Relevant Coursework: Data Structures & Algorithms, Database Management Systems, Operating Systems, Computer Networks, Software Engineering.
+
+TECHNICAL SKILLS
+Languages: Python, SQL, JavaScript, HTML, CSS
+Backend & APIs: FastAPI, Flask, SQLAlchemy, Alembic, REST APIs, OpenAPI, Pydantic
+Databases: PostgreSQL, Redis, SQLite, Database Optimization, Database Design
+DevOps & Testing: Docker, Git, GitHub, GitHub Actions, CI/CD, Linux, Pytest, Automated Testing, Unit Testing, Integration Testing
+Security: JWT, Application Security, Rate Limiting
+
+PROJECTS
+Campus Ledger API (Python, FastAPI, PostgreSQL, Redis, Docker, Pytest, GitHub Actions)
+- Architected a modular REST API for student club budgets and approval workflows using FastAPI, Pydantic validation, and SQLAlchemy.
+- Optimized PostgreSQL reporting queries using EXPLAIN ANALYZE and composite indexing, and added Redis caching for summary dashboards.
+- Implemented JWT authentication, role-based access control, and per-IP rate limiting to protect sensitive financial endpoints.
+- Built an automated testing suite of 58 Pytest unit and integration tests executed on every pull request via GitHub Actions CI/CD pipelines.
+- Containerized API and database services with Docker Compose and Alembic schema migrations.
+
+StudyPulse Notes Search (Python, Flask, PostgreSQL, Scikit-learn)
+- Built a semantic passage retrieval service using TF-IDF and cosine similarity over 1,200+ lecture note documents.
+- Added automated unit testing with Pytest covering tokenization, ranking relevance, and malformed input handling.
+
+INTERNSHIP EXPERIENCE
+Backend Engineering Intern | Kaveri Digital Labs (Synthetic Sample) | May 2025 - July 2025
+- Built 6 production REST API endpoints in FastAPI for inventory reporting with paginated exports and OpenAPI documentation.
+- Diagnosed and resolved N+1 query bottlenecks via SQL join refactoring and PostgreSQL database optimization, reducing query time by 60% in local staging benchmarks.
+- Participated in Agile/Scrum sprints, structured logging improvements, and peer code reviews with senior engineers.
+
+CERTIFICATIONS & ACHIEVEMENTS
+- Smart India Sample Hackathon Finalist (2024) - Built civic complaint routing prototype in 36 hours.
+- PostgreSQL Foundations Course Certificate (2025).

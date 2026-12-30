@@ -1,0 +1,26 @@
+Job Title: Senior Full Stack Engineer (React / TypeScript / Node.js)
+Company: Horizon Sample SaaS
+Location: Pune / Bengaluru (Hybrid)
+Work Authorization: Must be authorized to work in India without sponsorship.
+
+Requirements
+- 4+ years of professional full-stack engineering experience.
+- Deep expertise in React, TypeScript, and modern CSS (Tailwind CSS) with strong focus on Web Accessibility and Responsive Design.
+- Strong backend experience with Node.js (Express.js or NestJS), REST APIs, and PostgreSQL.
+- Hands-on experience with Redis, Docker, and CI/CD (GitHub Actions).
+- Proven track record with automated testing (Jest, Playwright, or React Testing Library).
+- Experience deploying and operating production services on AWS.
+
+Nice to Have
+- Experience with Kubernetes and Terraform.
+- Knowledge of GraphQL, WebSockets, or Microservices architecture.
+- Familiarity with observability tools (Prometheus, Grafana).
+- Experience mentoring junior engineers and leading technical design reviews.
+
+Education
+- Bachelor's degree in Computer Science or related discipline.
+
+Responsibilities
+- Own end-to-end delivery of customer-facing analytics features from API design to UI implementation.
+- Optimize API performance, database queries, and frontend bundle sizes.
+- Mentor engineers and enforce engineering quality through automated testing and code reviews.

@@ -1,0 +1,19 @@
+ROHAN DESAI
+rohan.sample@example.com
+
+OBJECTIVE
+Hardworking and passionate individual looking for a challenging opportunity where I can utilize my skills and grow professionally in a reputed organization.
+
+SKILLS
+Python, Java, C++, SQL, Communication, Teamwork, Fast Learner, Problem Solving, MS Excel, GitHub, FastAPI, Docker, Kubernetes, AWS, Machine Learning.
+
+PROJECTS
+Website Project
+Made a website for college using HTML and CSS. It was very good and worked nicely.
+
+Library App
+Created a small app to store books and users. Used Python to make the backend and tested manually.
+
+EDUCATION
+B.Sc Computer Science - 2025
+XYZ Sample College

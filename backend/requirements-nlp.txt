@@ -1,0 +1,9 @@
+# Optional Level 2 Local Semantic Intelligence Dependencies
+# Requires Python 3.12 or 3.13 on most platforms and ~1-2 GB free disk/RAM.
+# ATS Saathi automatically falls back to Level 1 (TF-IDF + RapidFuzz + Taxonomy)
+# if these packages or models are unavailable.
+sentence-transformers>=3.2.0,<4.0.0
+spacy>=3.7.6,<4.0.0
+# Optional OCR wrapper for scanned PDFs (also requires Tesseract binary installed):
+# pytesseract>=0.3.13,<1.0.0
+# Pillow>=10.4.0,<13.0.0

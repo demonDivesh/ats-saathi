@@ -1,0 +1,24 @@
+Job Title: Junior Software Engineer - Fresher (2026 Graduate)
+Company: Meridian Sample Software
+Location: Hyderabad / Remote (India)
+
+About the Role
+Meridian Sample Software welcomes final-year students and recent graduates (0-1 years of experience) passionate about backend and web development. No prior full-time corporate experience is required; strong projects and internships are valued.
+
+Mandatory Requirements
+- Currently pursuing or completed a B.Tech / B.E. / B.Sc in Computer Science, IT, or related field.
+- Strong foundation in Data Structures & Algorithms, OOP, and SQL.
+- Hands-on project or internship experience with Python or JavaScript.
+- Familiarity with Git version control and building REST APIs.
+- Basic understanding of relational databases such as PostgreSQL or MySQL.
+
+Preferred Skills
+- Experience with FastAPI, Flask, or React.
+- Exposure to Docker and Linux basics.
+- Experience writing unit tests with Pytest or Jest.
+- Participation in hackathons, open-source projects, or relevant technical internships.
+
+Responsibilities
+- Write clean, maintainable, and tested code under the mentorship of senior engineers.
+- Assist in debugging, API development, and writing technical documentation.
+- Participate in Agile sprint ceremonies and code reviews.

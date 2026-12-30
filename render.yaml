@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: ats-saathi-api
+    runtime: python
+    rootDir: .
+    buildCommand: pip install --upgrade pip && pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn app.main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: ENABLE_SEMANTIC_MODEL
+        value: "false"
+      - key: OLLAMA_ENABLED
+        value: "false"
+      - key: JWT_SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:///./ats_saathi_local.db
+      - key: CORS_ORIGINS
+        value: http://localhost:5173
